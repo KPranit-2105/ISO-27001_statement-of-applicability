@@ -45,12 +45,12 @@ Operating as a **100% remote-first organization** hosted entirely on **Amazon We
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                 ISO/IEC 27001:2022 ANNEX A SUMMARY METRICS                  │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│  Total Annex A Controls Evaluated   │  93 Controls                         │
-│  Applicable Controls                │  81 Controls (87.1%)                 │
-│  Excluded Controls (Defended)       │  12 Controls (12.9%)                 │
-│  Implemented Controls               │  67 Controls (82.7% of applicable)   │
-│  Partially Implemented Controls     │  11 Controls (13.6% of applicable)   │
-│  Planned Controls                   │   3 Controls (3.7% of applicable)    │
+│  Total Annex A Controls Evaluated   │  93 Controls                          │
+│  Applicable Controls                │  81 Controls (87.1%)                  │
+│  Excluded Controls (Defended)       │  12 Controls (12.9%)                  │
+│  Implemented Controls               │  67 Controls (82.7% of applicable)    │
+│  Partially Implemented Controls     │  11 Controls (13.6% of applicable)    │
+│  Planned Controls                   │   3 Controls (3.7% of applicable)     │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
