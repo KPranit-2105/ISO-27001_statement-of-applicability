@@ -1,0 +1,6 @@
+﻿Supplier Name,Provided Service,Criticality,Data Processed,Compliance Assurance
+Amazon Web Services (AWS),Cloud Infrastructure (IaaS / PaaS),Critical (Tier 1),"Customer Data, Code, Logs","ISO 27001, SOC 2 Type II, FedRAMP"
+Okta Inc.,"Identity Provider (IdP), SSO, MFA",Critical (Tier 1),"Employee Credentials, Auth Logs","ISO 27001, SOC 2 Type II"
+GitHub Inc.,Code Repository & CI/CD Pipelines,High (Tier 2),"Source Code, IaC Scripts","SOC 2 Type II, ISO 27001"
+CrowdStrike Inc.,Endpoint Detection & Response (EDR),High (Tier 2),Endpoint Telemetry,"SOC 2 Type II, FedRAMP"
+Slack Technologies,Internal Team Communications,Medium (Tier 3),Internal Operational Chat,"ISO 27001, SOC 2 Type II"

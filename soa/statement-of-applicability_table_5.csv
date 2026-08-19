@@ -1,0 +1,15 @@
+﻿Ref,Control Name,Applicable?,Status,Justification & Rationale,Risk Link,Control Owner,Evidence Ref
+7.1,Physical security perimeters,NO,Not Applicable,EXCLUSION: 100% remote organization. Zero corporate offices or data center premises. Physical hosting delegated to AWS.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.2,Physical entry,NO,Not Applicable,EXCLUSION: No corporate physical facilities exist. Delegated to AWS under cloud shared responsibility model (SOC 2 Type II).,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.3,"Securing offices, rooms & facilities",NO,Not Applicable,EXCLUSION: Remote workforce operates from distributed home locations; zero company server rooms or facilities.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.4,Physical security monitoring,NO,Not Applicable,EXCLUSION: No physical company premises to monitor with CCTV or physical alarms. AWS handles data center physical security.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.5,Protecting against physical threats,NO,Not Applicable,EXCLUSION: CNA maintains no physical equipment infrastructure. Cloud facilities managed by AWS.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.6,Working in secure areas,NO,Not Applicable,EXCLUSION: CNA does not operate physical secure processing areas or clean rooms.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.7,Clear desk and clear screen,YES,Implemented,Enforced screen lock timeout (5 minutes) on all managed laptops via Jamf MDM and policy prohibiting physical printing of PII.,R-002,IT Support Lead,POL-AUP-01
+7.8,Equipment siting and protection,NO,Not Applicable,EXCLUSION: No physical servers or network appliances owned/managed by CNA on physical premises.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.9,Security of assets off-premises,YES,Implemented,"Mandatory FileVault 2 disk encryption, remote wipe capabilities, and physical handling rules for company laptops outside home offices.",R-002,IT Support Lead,POL-REM-01
+7.10,Storage media,NO,Not Applicable,"EXCLUSION: Total prohibition of removable physical media (USBs, external hard drives) enforced via Jamf MDM hardware blocking.",N/A,IT Support Lead,EXCL-DOC-01
+7.11,Supporting utilities,NO,Not Applicable,"EXCLUSION: No physical server utilities (UPS, generators, HVAC) managed by CNA. Infrastructure utility resilience managed by AWS.",N/A,Senior GRC Analyst,EXCL-DOC-01
+7.12,Cabling security,NO,Not Applicable,EXCLUSION: CNA manages no physical network cabling or telecommunications lines.,N/A,Senior GRC Analyst,EXCL-DOC-01
+7.13,Equipment maintenance,NO,Not Applicable,EXCLUSION: Physical server maintenance handled by AWS. Laptops refreshed on 3-year hardware lifecycle without local repair.,N/A,IT Support Lead,EXCL-DOC-01
+7.14,Secure disposal or re-use of equipment,YES,Implemented,Remote IT asset disposal contracted via certified ITAD vendor providing NIST 800-88 cryptographic wipe certificates.,R-002,IT Support Lead,SOP-DISP-01

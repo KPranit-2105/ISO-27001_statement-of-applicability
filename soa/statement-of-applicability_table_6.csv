@@ -1,0 +1,35 @@
+﻿Ref,Control Name,Applicable?,Status,Justification & Rationale,Risk Link,Control Owner,Evidence Ref
+8.1,User endpoint devices,YES,Implemented,"Enforces mandatory Jamf MDM enrollment, FileVault encryption, automatic OS patching, and CrowdStrike Falcon EDR.","R-002, R-007",IT Support Lead,CFG-MDM-01
+8.2,Privileged access rights,YES,Implemented,AWS IAM Privileged Access managed via just-in-time Okta temporary credentials with time-bound session expiry.,"R-001, R-004",DevOps Lead,SOP-ACC-02
+8.3,Information access restriction,YES,Implemented,Network access restricted to AWS EKS container endpoints using AWS VPC private subnets and security group rules.,"R-001, R-008",DevOps Lead,CFG-AWS-08
+8.4,Access to source code,YES,Implemented,"GitHub Enterprise repository access restricted via SAML SSO, enforced MFA, and branch protection on `main`.",R-003,VP of Engineering,CFG-GH-01
+8.5,Secure authentication,YES,Implemented,"Enforces Okta WebAuthn/FIDO2 hardware keys, Phishing-Resistant MFA, and deprecation of legacy password-only auth.","R-001, R-007",Security Engineer,SOP-ACC-02
+8.6,Capacity management,YES,Implemented,AWS Auto Scaling Groups configured for EKS pods and RDS compute capacity monitored via CloudWatch alarms.,R-005,DevOps Lead,CFG-AWS-08
+8.7,Protection against malware,YES,Implemented,CrowdStrike Falcon EDR deployed across 100% of workstations with automated real-time threat isolation.,R-007,Security Engineer,CFG-EDR-01
+8.8,Management of technical vulnerabilities,YES,Partially Implemented,AWS Inspector scans production container images daily; endpoint software vulnerability patching SLA undergoing refinement.,"R-003, R-008",Security Engineer,REP-VULN-01
+8.9,Configuration management,YES,Implemented,100% cloud infrastructure managed via Terraform code; AWS Config rules detect unauthorized drift automatically.,"R-001, R-011",DevOps Lead,CFG-AWS-08
+8.10,Information deletion,YES,Implemented,Automated S3 lifecycle rules execute permanent deletion of customer telemetry data following 90-day retention SLA.,R-006,DevOps Lead,CFG-AWS-08
+8.11,Data masking,YES,Planned,Implementing AWS Kinesis stream data masking for sensitive customer fields (telemetry PII anonymization). Target: Q4 2026.,"R-004, R-006",DevOps Lead,PLN-MSK-01
+8.12,Data leakage prevention,YES,Partially Implemented,Endpoint DLP rules configured in CrowdStrike; AWS Macie PII scanning active on S3 buckets; inline cloud DLP expanding.,R-004,Security Engineer,CFG-DLP-01
+8.13,Information backup,YES,Implemented,AWS RDS automated daily snapshots with cross-region replication (`eu-central-1`) and quarterly restoration drills.,"R-005, R-011",DevOps Lead,TEST-BCP-09
+8.14,Redundancy of info processing facilities,YES,Implemented,Multi-AZ deployment across 3 availability zones in AWS `eu-west-1` with standby RDS failover instances.,R-005,DevOps Lead,CFG-AWS-08
+8.15,Logging,YES,Implemented,"AWS CloudTrail enabled across all accounts, capturing IAM, EKS, and S3 API calls into immutable WORM storage.","R-004, R-009",Security Engineer,LOG-AWS-03
+8.16,Monitoring activities,YES,Partially Implemented,AWS GuardDuty threat detection active; SIEM automated correlation rule expansion across Datadog in progress.,"R-004, R-009",Security Engineer,LOG-AWS-03
+8.17,Clock synchronization,YES,Implemented,"All AWS EC2 instances, EKS nodes, and developer laptops sync time via Network Time Protocol (NTP) to AWS Time Sync Service.",R-009,DevOps Lead,CFG-AWS-08
+8.18,Use of privileged utility programs,YES,Implemented,"Usage of cloud administration tools (AWS CLI, kubectl) restricted to authenticated IAM roles with MFA prompt.",R-001,DevOps Lead,SOP-ACC-02
+8.19,Installation of software on systems,YES,Implemented,Remote endpoint software installation restricted to Jamf Self Service portal; local admin rights revoked on developer laptops.,R-007,IT Support Lead,CFG-MDM-01
+8.20,Networks security,YES,Implemented,"AWS VPC subnets segregated into Public (ALB), Private (EKS), and Database (RDS isolated) layers; zero direct Internet access to DB.","R-001, R-007",DevOps Lead,CFG-AWS-08
+8.21,Security of network services,YES,Implemented,HTTPS enforced for all REST API endpoints via TLS 1.3 certificates managed by AWS Certificate Manager (ACM).,"R-001, R-008",Security Engineer,CFG-AWS-08
+8.22,Segregation of networks,YES,Implemented,Production VPC completely isolated from Staging and Development VPCs using non-peered AWS accounts under AWS Organizations.,"R-001, R-008",DevOps Lead,CFG-AWS-08
+8.23,Web filtering,YES,Partially Implemented,DNS-based web filtering deployed via CrowdStrike Falcon Agent; cloud web proxy category rules undergoing tuning.,R-007,Security Engineer,CFG-EDR-01
+8.24,Use of cryptography,YES,Implemented,AES-256 encryption enforced at rest for S3/RDS using AWS KMS Customer Managed Keys (CMKs); TLS 1.3 in transit.,"R-001, R-002",Security Engineer,CFG-AWS-08
+8.25,Secure development life cycle,YES,Implemented,"Mandatory security milestones in software development lifecycle (SDLC), code review requirements, and SAST pipeline integration.","R-003, R-008",VP of Engineering,SOP-DEV-01
+8.26,Application security requirements,YES,Implemented,"Formal security requirements documentation for new features, incorporating OWASP Top 10 mitigation guidelines.",R-008,VP of Engineering,SOP-DEV-01
+8.27,Secure system architecture & engineering,YES,Implemented,Zero-Trust architectural design pattern enforced across microservices; immutable container deployments in AWS EKS.,"R-001, R-008",VP of Engineering,SOP-DEV-01
+8.28,Secure coding,YES,Implemented,"Developer coding standards mandate parameterized SQL queries, automated input validation, and output encoding.","R-003, R-008",VP of Engineering,SOP-DEV-01
+8.29,Security testing in dev & acceptance,YES,Partially Implemented,GitHub Actions automated SAST (CodeQL) & dependency scanning active; Dynamic Application Security Testing (DAST) rollout in progress.,"R-003, R-008",VP of Engineering,CFG-GH-01
+8.30,Outsourced development,NO,Not Applicable,EXCLUSION: 100% of software development and IaC engineering is performed internally by full-time CNA employees.,N/A,VP of Engineering,EXCL-DOC-01
+8.31,"Separation of dev, test & prod environments",YES,Implemented,Production environments run in dedicated AWS accounts with separate IAM credentials; developers have no prod write access.,"R-001, R-003",DevOps Lead,CFG-AWS-08
+8.32,Change management,YES,Implemented,All infrastructure and application changes submitted via GitHub Pull Requests requiring green CI/CD build and 2 approvals.,"R-003, R-011",VP of Engineering,SOP-DEV-01
+8.33,Test information,YES,Implemented,Production customer data strictly prohibited in staging/test environments; synthetic telemetry datasets generated for testing.,R-004,VP of Engineering,SOP-DEV-01
+8.34,Protection of systems during audit testing,YES,Implemented,"Audit activities (vulnerability scans, penetration tests) restricted to designated staging accounts under formal rules of engagement.",R-009,Senior GRC Analyst,SOP-AUD-01

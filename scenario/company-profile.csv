@@ -1,0 +1,7 @@
+﻿Asset ID,Asset Category,Description,Storage Location,Classification
+AST-001,Customer Telemetry Data,Real-time event streams & ingested analytics data,"AWS S3 (eu-west-1), RDS PostgreSQL",Confidential
+AST-002,Customer PII & Credentials,"User accounts, emails, API keys, SSO tokens","AWS RDS PostgreSQL, Okta IdP",Restricted
+AST-003,Source Code & IaC,"Proprietary analytics algorithms, Terraform code",GitHub Enterprise Cloud,Proprietary
+AST-004,Master Cryptographic Keys,KMS Customer Managed Keys (CMKs) for data encryption,AWS KMS (Hardware Security Module),Confidential
+AST-005,Production Environment,"AWS EKS clusters, VPC networks, API gateways",AWS eu-west-1 & eu-central-1,Confidential
+AST-006,Developer Endpoints,Company-issued macOS laptops used by remote staff,Distributed Remote Workstations,Confidential

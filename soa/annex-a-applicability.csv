@@ -1,0 +1,11 @@
+﻿Control Owner Role,Primary Area of Focus,Count of Owned Controls,Key Control References
+DevOps Lead,"AWS Cloud Infra, CI/CD, IaC, BCP, KMS",21 Controls,"5.3, 5.13, 5.15, 5.23, 5.29, 5.30, 8.2, 8.3, 8.6, 8.9, 8.10, 8.13, 8.14, 8.17, 8.18, 8.20, 8.22, 8.31"
+Senior GRC Analyst,"Policy Governance, Audit, Compliance, SoA",16 Controls,"5.1, 5.12, 5.18, 5.19, 5.33, 5.35, 5.36, 5.37, 6.3, 6.7, 7.1–7.6, 7.8, 7.11, 7.12, 8.34"
+Security Engineer,"Threat Intel, Incident Response, EDR, SIEM",15 Controls,"5.6, 5.7, 5.17, 5.24, 5.25, 5.26, 5.28, 6.8, 8.5, 8.7, 8.8, 8.12, 8.15, 8.16, 8.21, 8.23, 8.24"
+VP of Engineering,"SDLC, Secure Coding, Change Mgmt, GitHub",12 Controls,"5.8, 5.21, 5.32, 8.4, 8.25, 8.26, 8.27, 8.28, 8.29, 8.30, 8.32, 8.33"
+IT Support Lead,"Endpoints, MDM, Identity Provisioning, ITAD",9 Controls,"5.9, 5.11, 5.16, 7.7, 7.9, 7.10, 7.13, 7.14, 8.1, 8.19"
+HR Lead,"Screening, Employment Contracts, Offboarding",5 Controls,"5.10, 6.1, 6.2, 6.4, 6.5"
+Legal Counsel,"Contracts, Supplier Agreements, Regulatory",4 Controls,"5.5, 5.20, 5.31, 6.6"
+Data Protection Officer,"Privacy, PII Protection, GDPR Oversight",2 Controls,"5.34, 8.11"
+Chief Executive Officer / CISO,"Executive Governance, Steering Committee",9 Controls,"5.2, 5.4, 5.27, etc."
+TOTAL,,93 Controls,

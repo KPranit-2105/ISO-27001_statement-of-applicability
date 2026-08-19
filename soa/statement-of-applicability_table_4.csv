@@ -1,0 +1,9 @@
+﻿Ref,Control Name,Applicable?,Status,Justification & Rationale,Risk Link,Control Owner,Evidence Ref
+6.1,Screening,YES,Implemented,"Mandatory pre-employment background checks (identity, employment history, criminal background checks) for all personnel.",R-004,HR Lead,REC-HR-01
+6.2,Terms & conditions of employment,YES,Implemented,"Employment contracts mandate compliance with security policies, confidentiality obligations, and IP assignment.",R-004,HR Lead,REC-HR-01
+6.3,"Info sec awareness, education & training",YES,Partially Implemented,Annual security awareness training & monthly phishing simulations active; specialized developer secure coding training in rollout.,"R-003, R-007",Senior GRC Analyst,REC-TRN-04
+6.4,Disciplinary process,YES,Implemented,Formal HR disciplinary procedure defining consequences for deliberate security policy violations or gross negligence.,R-004,HR Lead,POL-HR-01
+6.5,Responsibilities after termination/change,YES,Implemented,Post-employment non-disclosure obligations enforced; immediate revocation of all identity credentials upon departure notification.,R-012,HR Lead,SOP-OFF-01
+6.6,Confidentiality or NDAs,YES,Implemented,"Binding Non-Disclosure Agreements (NDAs) signed prior to granting system access for employees, contractors, and vendors.",R-004,Legal Counsel,REC-HR-01
+6.7,Remote working,YES,Implemented,"Dedicated Remote Work Policy governing secure home office environment, mandatory VPN/Zero-Trust, and prohibited public Wi-Fi.","R-002, R-007",Senior GRC Analyst,POL-REM-01
+6.8,Info sec event reporting,YES,Implemented,"Clear employee reporting procedure for suspicious emails, lost laptops, or anomalous system behavior via Slack `#sec-report`.","R-002, R-007",Security Engineer,REC-TRN-04

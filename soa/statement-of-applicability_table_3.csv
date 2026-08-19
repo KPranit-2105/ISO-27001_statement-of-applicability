@@ -1,0 +1,38 @@
+﻿Ref,Control Name,Applicable?,Status,Justification & Rationale,Risk Link,Control Owner,Evidence Ref
+5.1,Policies for information security,YES,Implemented,"Required for ISMS governance, establishing information security principles and policy framework.","R-001, R-004",Senior GRC Analyst,POL-SEC-01
+5.2,Information security roles & responsibilities,YES,Implemented,"Establishes explicit security ownership across CISO, DevOps, Engineering, HR, and GRC functions.","R-001, R-012",CISO,POL-SEC-01
+5.3,Segregation of duties,YES,Implemented,"Mandates separation between code development, pull request approvals, and production deployment pipeline access.","R-003, R-004",VP of Engineering,SOP-ACC-02
+5.4,Management responsibilities,YES,Implemented,"Requires executive oversight, security Steering Committee governance, and budget authorization.","R-001, R-010",Chief Executive Officer,MIN-MGT-10
+5.5,Contact with authorities,YES,Implemented,"Maintains formal contact procedures with UK ICO, NCSC, and law enforcement agencies for incident response.","R-006, R-009",Legal Counsel,POL-INC-06
+5.6,Contact with special interest groups,YES,Implemented,"Active membership in CIS Benchmarks community, OWASP, and Cloud Security Alliance (CSA) for threat sharing.","R-003, R-008",Security Engineer,REC-SIG-01
+5.7,Threat intelligence,YES,Planned,Subscribing to automated AWS GuardDuty & commercial threat feeds for proactive indicator analysis. Target: Q4 2026.,"R-007, R-009",Security Engineer,PLN-THR-01
+5.8,Information security in project management,YES,Implemented,Integrates threat modeling and security requirements into sprint planning and product feature engineering.,"R-003, R-008",VP of Engineering,SOP-DEV-01
+5.9,Inventory of information and other assets,YES,Implemented,"Automated asset inventory maintained via AWS Tagging, Jamf MDM asset database, and Okta application registry.","R-001, R-002",IT Support Lead,AST-REG-01
+5.1,Acceptable use of information & assets,YES,Implemented,"Binds employees to policy governing corporate laptops, cloud resources, PII handling, and remote work safety.","R-002, R-007",HR Lead,POL-AUP-01
+5.11,Return of assets,YES,Implemented,Formal procedure for remote employee offboarding and prepaid shipping return of company-issued laptops.,"R-002, R-012",IT Support Lead,SOP-OFF-01
+5.12,Classification of information,YES,Implemented,"Establishes 4-tier data classification (Public, Internal, Confidential, Restricted) for telemetry and PII.","R-001, R-004",Senior GRC Analyst,POL-DAT-01
+5.13,Labelling of information,YES,Implemented,Mandatory AWS S3 tagging (`DataClassification=Restricted`) and document metadata headers enforcing data rules.,"R-004, R-006",DevOps Lead,CFG-AWS-08
+5.14,Information transfer,YES,Implemented,Mandates TLS 1.3 encryption for all external API data transfers and HTTPS/SFTP for partner telemetry streams.,"R-001, R-006",VP of Engineering,POL-DAT-01
+5.15,Access control,YES,Implemented,Establishes Role-Based Access Control (RBAC) and Least Privilege enforcement via Okta and AWS IAM policies.,"R-001, R-004",DevOps Lead,SOP-ACC-02
+5.16,Identity management,YES,Implemented,"Centralized user life-cycle management, Single Sign-On (SSO), and automated identity provisioning via Okta SCIM.","R-001, R-012",IT Support Lead,SOP-ACC-02
+5.17,Authentication information,YES,Implemented,"Mandates minimum 16-character passwords, automated vaulting via 1Password Enterprise, and FIDO2 MFA tokens.","R-001, R-007",Security Engineer,POL-SEC-01
+5.18,Access rights,YES,Implemented,Requires quarterly access certification reviews by department managers and immediate post-termination revocation.,"R-001, R-012",Senior GRC Analyst,REC-ACC-01
+5.19,Info sec in supplier relationships,YES,Partially Implemented,"Annual vendor security reviews enforced for Tier 1 suppliers (AWS, Okta); tier 2/3 reviews currently being formalized.",R-010,Senior GRC Analyst,VEND-EVAL-07
+5.2,Addressing security within supplier agreements,YES,Partially Implemented,Mandatory security addendums & DPAs required for critical vendors; historical vendor agreements under review.,"R-006, R-010",Legal Counsel,VEND-EVAL-07
+5.21,Managing security in ICT supply chain,YES,Partially Implemented,"Evaluation of cloud supply chain dependencies (AWS, GitHub, EDR); automated software BOM scanning in progress.","R-003, R-010",VP of Engineering,VEND-EVAL-07
+5.22,Monitoring & review of supplier services,YES,Partially Implemented,Monitoring AWS/Okta SOC 2 reports and status RSS feeds; SLA violation logging being integrated into Datadog.,R-010,DevOps Lead,VEND-EVAL-07
+5.23,Info sec for use of cloud services,YES,Implemented,"Enforces AWS CIS Benchmarks, AWS Service Control Policies, S3 public access blocks, and KMS envelope encryption.","R-001, R-005",DevOps Lead,CFG-AWS-08
+5.24,Incident management planning & preparation,YES,Implemented,"Formal Incident Response Plan defining 4 severity tiers, incident commander roles, and 24-hour breach protocols.",R-009,Security Engineer,POL-INC-06
+5.25,Assessment & decision on security events,YES,Implemented,Automated triage rules in AWS GuardDuty and Datadog routing security anomalies to Security Engineer on-call.,R-009,Security Engineer,INC-RPT-06
+5.26,Response to information security incidents,YES,Implemented,"Playbooks for remote workstation isolation, compromised AWS IAM key revocation, and PII breach notifications.","R-004, R-009",Security Engineer,INC-RPT-06
+5.27,Learning from information security incidents,YES,Implemented,Mandatory blameless post-mortem reviews following any P2+ security incident to update controls and policies.,R-009,CISO,INC-RPT-06
+5.28,Collection of evidence,YES,Implemented,Immutable AWS CloudTrail audit logs stored in write-once-read-many (WORM) S3 buckets for forensic analysis.,"R-004, R-009",Security Engineer,LOG-AWS-03
+5.29,Info sec during disruption,YES,Partially Implemented,Business Continuity Plan defined for remote operations; cross-region AWS DR failover scripts pending live test.,R-005,DevOps Lead,TEST-BCP-09
+5.3,ICT readiness for business continuity,YES,Implemented,AWS RDS Multi-AZ automated failover with 15-minute RPO and 1-hour RTO configured for core SaaS ingestion.,R-005,DevOps Lead,TEST-BCP-09
+5.31,"Legal, statutory & contractual requirements",YES,Implemented,"Comprehensive compliance register mapping requirements under UK GDPR, EU GDPR, NIS2 Directive, and client SLAs.",R-006,Legal Counsel,REG-REG-01
+5.32,Intellectual property rights,YES,Implemented,Employee invention assignment agreements and open-source software license scanning (FOSS) in CI/CD pipeline.,R-003,Legal Counsel,POL-AUP-01
+5.33,Protection of records,YES,Implemented,"Retaining financial, employee, and security log records in accordance with statutory timelines and encrypted backups.",R-006,Senior GRC Analyst,POL-DAT-01
+5.34,Privacy and protection of PII,YES,Implemented,"Technical measures including TLS 1.3 transit encryption, KMS storage encryption, Data Processing Agreements, DPO oversight.","R-004, R-006",Data Protection Officer,POL-PRIV-01
+5.35,Independent review of info security,YES,Planned,Engaging accredited external ISO 27001 auditor & third-party penetration testing firm. Target: Q4 2026.,"R-008, R-010",Senior GRC Analyst,PLN-AUD-01
+5.36,Compliance with policies & standards,YES,Implemented,Automated compliance scanning via AWS Security Hub and quarterly internal ISMS compliance reviews.,R-001,Senior GRC Analyst,REP-RISK-05
+5.37,Documented operating procedures,YES,Implemented,"Standard Operating Procedures (SOPs) maintained in version-controlled Confluence for all IT, DevOps, and Security tasks.","R-001, R-009",Senior GRC Analyst,SOP-OPS-01

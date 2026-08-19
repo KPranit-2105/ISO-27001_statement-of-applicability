@@ -1,0 +1,5 @@
+﻿Interface Partner,Interface Type,Security Boundaries & Controls
+Enterprise Clients,Public HTTPS APIs & Web Dashboard,"TLS 1.3 encryption in transit, OAuth2/OIDC tokens, AWS WAF rate limiting"
+AWS Cloud (IaaS),Cloud Hypervisor & Data Center,AWS Shared Responsibility Model (AWS SOC 2 Type II / ISO 27001 verified)
+Okta (IdP),Federated Identity Authentication,"SAML 2.0 / SCIM protocol, enforced WebAuthn/FIDO2 MFA"
+GitHub Enterprise,Version Control & Continuous Delivery,"SSH key access, enforced branch protection, mandatory PR review"

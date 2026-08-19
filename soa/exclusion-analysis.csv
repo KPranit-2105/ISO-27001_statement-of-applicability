@@ -1,0 +1,13 @@
+﻿Control Ref,Control Name,Theme,Primary Reason for Exclusion,Alternative Compensating Control,Residual Risk
+7.1,Physical security perimeters,Physical,Zero corporate physical offices or facilities,8.1 Jamf MDM Laptop Disk Encrypt + CrowdStrike EDR,Low (1)
+7.2,Physical entry,Physical,No company physical premises to control entry,AWS SOC 2 Type II / ISO 27001 Data Center Certs,Low (1)
+7.3,"Securing offices, rooms & facilities",Physical,Fully remote workforce; zero corporate facilities,6.7 Remote Work Policy + 8.5 FIDO2 Okta MFA,Low (1)
+7.4,Physical security monitoring,Physical,No corporate physical facilities to monitor via CCTV,AWS SOC 2 + 8.16 CloudTrail/GuardDuty Logging,Low (1)
+7.5,Protecting against physical threats,Physical,No physical equipment hosted on CNA premises,AWS Infra Resilience + Multi-AZ RDS Failover,Low (1)
+7.6,Working in secure areas,Physical,No physical secure processing areas or clean rooms,8.3 IAM RBAC + 8.22 VPC Network Segregation,Low (1)
+7.8,Equipment siting and protection,Physical,Zero physical server hardware owned/leased,AWS Shared Responsibility + Managed Laptops (8.1),Low (1)
+7.10,Storage media,Physical,Total policy & MDM block on physical USB storage,Jamf MDM Hardware USB Block + AWS KMS AES-256,Low (1)
+7.11,Supporting utilities,Physical,No physical power/UPS/HVAC managed by CNA,AWS Infrastructure Utility SLA (99.99%),Low (1)
+7.12,Cabling security,Physical,No physical network cabling managed by CNA,TLS 1.3 Encryption in transit + AWS Virtual Net,Low (1)
+7.13,Equipment maintenance,Physical,Physical server maintenance handled by AWS,3-Year Laptop Refresh Policy + AWS Managed Infra,Low (1)
+8.30,Outsourced development,Technological,100% of software development performed in-house,8.25 Secure SDLC + 8.28 In-house Code Review,Low (1)
